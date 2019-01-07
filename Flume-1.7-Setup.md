@@ -87,6 +87,7 @@ bin/flume-ng agent --conf conf --conf-file conf/example.conf --name a1 -Dflume.r
 #-- post some messages
 for num in {1..1200}; do echo $num; echo "`date` exception  New Hellow World $num" | nc localhost 44444 ; sleep 0.01;  done
 
+echo "`date` exception  New Cluster World" | nc localhost 44444 
 
 ***********************  Hadoop SET UP *******************************
 
