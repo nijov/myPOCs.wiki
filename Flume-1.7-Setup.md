@@ -85,7 +85,7 @@ export JAVA_HOME=/Users/nijovarghese/jdk_7/
 bin/flume-ng agent --conf conf --conf-file conf/example.conf --name a1 -Dflume.root.logger=DEBUG,console
 
 #-- post some messages
-for num in {1..1200}; do echo $num; echo "`date` exception  New Hellow World $num" | nc localhost 44444 ; sleep 0.01;  done
+for num in {1..120}; do echo $num; echo "`date` exception  New Hellow World X $num" | nc localhost 44444 ; sleep 0.01;  done
 
 echo "`date` exception  New Cluster World" | nc localhost 44444 
 
