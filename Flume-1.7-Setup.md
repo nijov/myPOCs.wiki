@@ -77,6 +77,28 @@ copy the hadoop jars to flume lib folder
   cp /home/ec2-user/hadoop-2.7.7/share/hadoop/common/*.jar /home/ec2-user/apache-flume-1.7.0-bin/lib/
   cp /home/ec2-user/hadoop-2.7.7/share/hadoop/common/lib/*.jar /home/ec2-user/apache-flume-1.7.0-bin/lib/
 
+Jars --needed
+-rw-r--r-- 1 ccms ccms 3566844 Jan 18 14:18 core-3.1.1.jar
+-rw-r--r-- 1 ccms ccms 4203147 Jan 18 14:33 hadoop-core-1.2.1.jar
+-rw-r--r-- 1 ccms ccms  188671 Jan 18 16:43 commons-beanutils-1.7.0.jar
+-rw-r--r-- 1 ccms ccms  206035 Jan 18 16:43 commons-beanutils-core-1.8.0.jar
+-rw-r--r-- 1 ccms ccms   41123 Jan 18 16:43 commons-cli-1.2.jar
+-rw-r--r-- 1 ccms ccms   58160 Jan 18 16:43 commons-codec-1.4.jar
+-rw-r--r-- 1 ccms ccms  575389 Jan 18 16:43 commons-collections-3.2.1.jar
+-rw-r--r-- 1 ccms ccms  298829 Jan 18 16:43 commons-configuration-1.6.jar
+-rw-r--r-- 1 ccms ccms   13619 Jan 18 16:43 commons-daemon-1.0.1.jar
+-rw-r--r-- 1 ccms ccms  143602 Jan 18 16:43 commons-digester-1.8.jar
+-rw-r--r-- 1 ccms ccms  112341 Jan 18 16:43 commons-el-1.0.jar
+-rw-r--r-- 1 ccms ccms  279781 Jan 18 16:43 commons-httpclient-3.0.1.jar
+-rw-r--r-- 1 ccms ccms  163151 Jan 18 16:43 commons-io-2.1.jar
+-rw-r--r-- 1 ccms ccms  261809 Jan 18 16:43 commons-lang-2.4.jar
+-rw-r--r-- 1 ccms ccms   26202 Jan 18 16:43 commons-logging-api-1.0.4.jar
+-rw-r--r-- 1 ccms ccms   60686 Jan 18 16:43 commons-logging-1.1.1.jar
+-rw-r--r-- 1 ccms ccms  832410 Jan 18 16:43 commons-math-2.1.jar
+-rw-r--r-- 1 ccms ccms  273370 Jan 18 16:43 commons-net-3.1.jar
+-rw-r--r-- 1 root root    3054 Jan 30 16:57 flume-ssc-client-0.0.1.jar
+
+
 #------------------------
 Start flume
 #------------------------
